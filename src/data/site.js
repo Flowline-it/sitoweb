@@ -22,12 +22,12 @@ export const SITE = {
   vat: 'IT02110530850',
   linkedin: 'https://www.linkedin.com/company/flowline-it/',
   instagram: 'https://www.instagram.com/flowline.it/',
-  supabaseUrl: 'https://dwsdrhqsqofublntmyma.supabase.co',
-  // Progetto Supabase "FLOWLINE JOURNAL" (non più quello di Hostinger Horizons): solo il Journal.
-  // Il form contatti scrive in "Lead Flowline", vedi RICHIESTE più sotto.
+  supabaseUrl: 'https://adaaubcarnczlmenfwam.supabase.co',
+  // Progetto Supabase "Lead Flowline": Journal (dal 17/12/2026; prima stava in "FLOWLINE JOURNAL").
+  // Newsletter e form contatti usano lo stesso progetto, vedi più sotto.
   // Chiave pubblica "anon": può solo fare ciò che le policy RLS permettono.
   supabaseAnonKey:
-    'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR3c2RyaHFzcW9mdWJsbnRteW1hIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTI4NDMxMDcsImV4cCI6MjEwODQxOTEwN30.-mCxe4HJ_Ookc6-KAcBGes1isW89k7termKc837DGkc',
+    'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFkYWF1YmNhcm5jemxtZW5md2FtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI5OTg4MTMsImV4cCI6MjA5ODU3NDgxM30.DpJtOCbhBfn82a-DDac7olzYPYFMvJc2rX5jeNkvGrg',
 };
 
 // Newsletter: iscritti nel progetto Supabase "Lead Flowline" (lo stesso di Outbound, sezione Newsletter).
