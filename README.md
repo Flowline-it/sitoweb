@@ -32,7 +32,7 @@ Su `/journal/admin` si accede con email e password dell'account Supabase del Jou
 
 La pagina usa la chiave pubblica `anon`: **cosa può fare un utente lo decidono le policy RLS del database**.
 
-Database: progetto Supabase **FLOWLINE JOURNAL** (`dwsdrhqsqofublntmyma`), che sostituisce quello creato da Hostinger Horizons. Scrivono nel Journal (articoli, categorie, tag, autori, immagini nel bucket `journal-media`) e leggevano le vecchie richieste del form (`consultations`) solo gli account il cui indirizzo è nella tabella `journal_editors`. Per aggiungere una persona alla redazione: crea l'utente in Supabase (Authentication → Users) e aggiungi la sua email a `journal_editors`. Le iscrizioni libere conviene comunque tenerle disattivate.
+Database: progetto Supabase **Lead Flowline** (`adaaubcarnczlmenfwam`), tabelle `journal_*` (dal 17/12/2026; prima stavano nel progetto FLOWLINE JOURNAL). Scrivono nel Journal (articoli, categorie, tag, autori, immagini nel bucket `journal-media`) e leggevano le vecchie richieste del form (`consultations`) solo gli account il cui indirizzo è nella tabella `journal_editors`. Per aggiungere una persona alla redazione: crea l'utente in Supabase (Authentication → Users) e aggiungi la sua email a `journal_editors`. Le iscrizioni libere conviene comunque tenerle disattivate.
 
 Pubblicazione da n8n: funzione `publish-article` dello stesso progetto, con l'intestazione `x-api-key` uguale al secret `JOURNAL_API_KEY`. Copia la copertina nello storage del Journal e crea categorie e tag mancanti.
 
