@@ -1,0 +1,1 @@
+import"./journal.C6RLFb3B.js";

@@ -1,0 +1,1 @@
+import"./newsletter.C7at5XA8.js";
